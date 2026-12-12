@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@theme {
+    --color-light-background: #FAF8F6;
+    --color-pink-background: #F5E8F1;
+    --color-primary: #763664;
+    --color-light-text: #5E5550;
+    --font-sans: "Fraunces";
+}
+
+@utility container {
+    @apply mx-auto px-4 xl:px-25 2xl:px-35;
+}
+
+@utility list-hover{
+    @apply relative after:content-[''] 
+           after:absolute 
+           after:left-0 
+           after:-bottom-px 
+           after:w-0 
+           after:h-0.5
+           after:bg-(--color-primary)
+           after:transition-[width]
+           after:duration-300
+           after:ease-in-out
+           hover:after:w-full
+}
+
+@utility btn{
+    @apply border rounded-3xl border-primary text-primary py-2.75 px-7
+}
+
+@utility btn-dark-hover{
+    @apply hover:bg-primary hover:text-white transition duration-300
+}
+
+@utility btn-light-hover{
+    @apply hover:bg-light-background hover:text-primary transition duration-300
+}
