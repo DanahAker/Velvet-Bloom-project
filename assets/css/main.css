@@ -2,6 +2,7 @@
 
 @theme {
     --color-light-background: #FAF8F6;
+    --color-dark-background: #E7E1DC;
     --color-pink-background: #F5E8F1;
     --color-primary: #763664;
     --color-light-text: #5E5550;
@@ -9,7 +10,7 @@
 }
 
 @utility container {
-    @apply mx-auto px-4 xl:px-25 2xl:px-35;
+    @apply mx-auto px-7 xl:px-20 2xl:px-30;
 }
 
 @utility list-hover{
@@ -31,9 +32,21 @@
 }
 
 @utility btn-dark-hover{
-    @apply hover:bg-primary hover:text-white transition duration-300
+    @apply hover:bg-primary hover:text-white transition duration-500
 }
 
 @utility btn-light-hover{
-    @apply hover:bg-light-background hover:text-primary transition duration-300
+    @apply hover:bg-light-background hover:text-primary transition duration-500
+}
+
+@utility section-tag{
+    @apply font-semibold text-sm text-primary
+}
+
+@utility h2{
+    @apply text-4xl
+}
+
+@utility see-more{
+    @apply justify-between items-center gap-2 text-primary font-semibold text-base
 }
